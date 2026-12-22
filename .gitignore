@@ -1,0 +1,17 @@
+# OS metadata and Python artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# User data and downloaded media
+dl_out/
+dl_err.txt
+downloads/
+cookies.txt
+.env
+.env.*
+!.env.example
